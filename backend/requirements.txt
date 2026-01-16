@@ -1,0 +1,16 @@
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+torch
+pypdf
+python-dotenv
+pandas
+scikit-learn
+langchain-text-splitters
+langchain-core
+huggingface_hub
